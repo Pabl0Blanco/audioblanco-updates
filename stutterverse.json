@@ -1,14 +1,14 @@
 {
-  "latest": "1.15.0",
+  "latest": "1.16.0",
   "url": "https://www.pabloblancomixing.com/stutterverse",
-  "notes": "Speed 1/2, combo mode with a Character slider for each style, and updates with one click right inside the plug-in.",
+  "notes": "Double-click an echo bar to mute it and build your own stutter patterns. Tremolo Rate now works like Speed (incl. 1/2 and custom values), plus a new blue-grey look.",
   "mac": {
-    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.15.0/StutterVerse-1.15.0-Mac.pkg",
-    "sha256": "e910822273094ac1e4be35b070e134726cb05b0cfe070fd3fa4ce18ff89c02a2"
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.16.0/StutterVerse-1.16.0-Mac.pkg",
+    "sha256": "38083d7c722a5e43ce7ed8bcca354ba917069a930e41e6d14b87348859ca10f5"
   },
   "win": {
-    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.15.0/StutterVerse-1.15.0-Windows.exe",
-    "sha256": "f81ca7bad98724406bc76054a7cf9e4e9187bf576518c8c456530190afb9faaf"
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.16.0/StutterVerse-1.16.0-Windows.exe",
+    "sha256": "2ac6747b8ac2d41e22bfd647bf9bff59feeebfef6fbb1ab13cf66d4f9091c571"
   },
-  "sig": "20b148e713024fac74cb19a41a8c2ff3936c1db504e9a0b524bfd0d903a9e3c5568aa869bda8101aec4a478d3a5d3763759e9b9371f49b778816722bfd163765e668741ff4db4b6f1ca74e7bb16007401921f3cb1477003503338710df2c7b3e9ab54ef9fd9fcb1a0e243370918aad977b038011fffcba01d7b38379a418f86e92f29136849abc3de76076f9d33d50cc5323ab3d36caedcc5dbccb51eac86ce580d3a94f73800055c5bf89a0ce9b4f0991e4d04bf5d3e5aceb893e4581912641a75abd9c5e3708d45735be374ec4ff865aac707d4480a1daef3a8bdffe3edf74e7f0174375361359636d77546f3e9eb5975c6b224f47f23cda6bb93ad923803c74519c2eae0be6e16da49ae1b43dfadc9fccd0af829fb58e90c2a024ef77fcfe0b75ff6a7921b6f472fe727d5db9a16e27affd85a562d63012993d8a4f6a85e1e511c5d7da1b1527478fdb7953204ea6a24a4f58be7776681830e238ab78042ed8ef1889b0c823e48b100dbe373ce79d39f9ded4dc4da8ad021bcb7fdf03fd4f"
+  "sig": "91e7b3d9ba1cb343deaf76a55f1faf58c3bd3bccd6e3a101e7acefdb7a0889a1d7364c3ac4659999f166f1326a736c60556e7eb018af02bae4a12c6721e5fb14354c73449f80340aed3446b1ea235790844184b44674ffacd1dd3be356cd8e3d5e4e631c99dce11097ef93ecb60f40b2ebfbb9cd7a3d8669c9f81581c1209cb849d4b14896a558626f1624c849f93677ba4529faddae506972b034f8ef4f7ab420b51dfb8a8bc747288548e340cccd4d16db6b87cef65707f2322616036e16b603923a776c828e306d33f7afc12145c03d05c9457c5d965a0be90cbba51cd0fa521d3ea8566b89caa6035c61b7e62f61c648efddcbe12b3ff2f72de9a25b64cc0f2b764278260743927a5697ff85a6666206684bfa494ee98dcdb27117033441cd4e4715309bcc8cb113234ac69926355e600547323045e589698f5345df046345194d05dca42c5982342868d04b80e13a1bececf02edbc5165c59cb4bdcfbae2034d11bd32ebc0dd21ed31d2df85776a5f47e39d0c3cb803b7e8f28ae64d2c3"
 }
