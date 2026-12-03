@@ -1,14 +1,14 @@
 {
   "latest": "1.18.3",
   "url": "https://www.pabloblancomixing.com/stutterverse",
-  "notes": "New clip editor: record your line, pick the first syllable or the whole line and drag the finished stutter clip into your DAW. Intro mode, per-echo pan, Word Cut for the reverse and a signed, notarized Mac installer.",
+  "notes": "New clip editor: record your line, pick the first syllable or the whole line and drag the finished stutter clip into your DAW. Intro mode, per-echo pan, Word Cut for the reverse, a notarized Mac installer and a PACE-signed AAX for Pro Tools.",
   "mac": {
     "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.18.3/StutterVerse-1.18.3-Mac.pkg",
-    "sha256": "878b09f5a859e8dae393bb5b5f1f6b5f42580351a5ac09abc67d46d68b16b961"
+    "sha256": "087fce023e6c62aa193a5939e867042e0859818bca74bfb389c67f29c7973d0b"
   },
   "win": {
     "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.18.3/StutterVerse-1.18.3-Windows.exe",
     "sha256": "a963282c996ac048b2a4d27b38609a69423cbc71df73f4e37866e75854f8928f"
   },
-  "sig": "6b02541e036944f79e77a8c8ab7b9ea60d3153d31aad85360e65dfe698898b8a61726945aa7097f214e3cce664cb0a52505fbf9225625e0063ca5a2ab04723a55d970f7cbc07a9f30051aec260d91fe0c39a6caffb636659f628e4b91612cf4edb5a71b58ad433e4f601be7fb6fb5e0e0dff0aeba7559556593bf9222f8fef4ffa7381856ad84ce0e27e099e8d01aa87c0e946b0e5016c6f516121291c58092fb5dec27db5a924633c3171ea40496c10d7b7a2586d296572e5cf42a3a7415613acc855d8e8ed266f0cab8c2715515df9e5b9ec6c10a52c38ae7ae87db826c0e73b7f19c63f04dbff739381c39e85413ce9224ea975279b3969ab4ec7e6f2814f03effdd2e7e83eee568247b0c8df39b5168d1532bd2fdc74b2fe14657c11158eed826b5bfd2ad37545217573fb70182d0c069c4dabb26c0f5251fa11ac02e4730743fb38f2a33a9dc6024a1a89d3116b9977a27585ceb362927314c39cbc51212dab45c528d85da42d032b5ea8605baca7269f15b6fde43fe802025611c4e35a"
+  "sig": "40da72716e58bec8036f1e4ba519754314c1555bb65b0c6d5ecc56861247eeed1190463d0726e20297ef7d248fb2610366aa6b5ec23e4e5d6edeff748f6cdfe113f71113da7e88621a6fa2fde7a89bc344896aa3e7c7f71a9e2d2627914268c3a98c24981cb24eba75c3cf5b8dea3786aae38857ced7f6859604fd1d4fb394ba755a7780ece52a5962395bef3f86640038a23c31ca0152bd0436737260f9dd1c36d3aa72a243749a9258c769a168cdfa16eec18385903a4b7078baf070953e6990dd6a29ec024c6e3c54868a91505fe9abdb3d435457a7a030cf109d8c274f4b28c16d8c9371757058661da79f2facfa3d28c23eb345416166f13a3b36bf6f7a36dd6d0b7a55a772c6b09489b1bdd26caeeb094b5c0082646f6c554b201b176a81e7032027dfae1e1a4548862eb51321c38fb93f5bbb2a7bf22dcdcf1d87a870aafd771d2c5f8a70e750136cf342044d644b96bcb8ad6cf6b16d470ace00d98b68b2a88806eb87b75b2c4da104770461c002961f4759819046a1cb2e7488e7e0"
 }
