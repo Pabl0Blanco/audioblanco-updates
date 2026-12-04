@@ -1,14 +1,14 @@
 {
-  "latest": "1.18.3",
+  "latest": "1.18.4",
   "url": "https://www.pabloblancomixing.com/stutterverse",
-  "notes": "New clip editor: record your line, pick the first syllable or the whole line and drag the finished stutter clip into your DAW. Intro mode, per-echo pan, Word Cut for the reverse, a notarized Mac installer and a PACE-signed AAX for Pro Tools.",
+  "notes": "Stutter and reverb mix now default to 100 % in every preset, Classic loads correctly in Pro Tools, and the AAX is PACE-signed for Pro Tools.",
   "mac": {
-    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.18.3/StutterVerse-1.18.3-Mac.pkg",
-    "sha256": "087fce023e6c62aa193a5939e867042e0859818bca74bfb389c67f29c7973d0b"
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.18.4/StutterVerse-1.18.4-Mac.pkg",
+    "sha256": "967673ce4c01f14122c1a21e9c95fd6ece7f2f26e1761a1987d0039786705481"
   },
   "win": {
-    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.18.3/StutterVerse-1.18.3-Windows.exe",
-    "sha256": "a963282c996ac048b2a4d27b38609a69423cbc71df73f4e37866e75854f8928f"
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.18.4/StutterVerse-1.18.4-Windows.exe",
+    "sha256": "61831c6cfe2b4fcc8ad23a63e00a08838b164582f6ec4d5f8d50909daf045a17"
   },
-  "sig": "40da72716e58bec8036f1e4ba519754314c1555bb65b0c6d5ecc56861247eeed1190463d0726e20297ef7d248fb2610366aa6b5ec23e4e5d6edeff748f6cdfe113f71113da7e88621a6fa2fde7a89bc344896aa3e7c7f71a9e2d2627914268c3a98c24981cb24eba75c3cf5b8dea3786aae38857ced7f6859604fd1d4fb394ba755a7780ece52a5962395bef3f86640038a23c31ca0152bd0436737260f9dd1c36d3aa72a243749a9258c769a168cdfa16eec18385903a4b7078baf070953e6990dd6a29ec024c6e3c54868a91505fe9abdb3d435457a7a030cf109d8c274f4b28c16d8c9371757058661da79f2facfa3d28c23eb345416166f13a3b36bf6f7a36dd6d0b7a55a772c6b09489b1bdd26caeeb094b5c0082646f6c554b201b176a81e7032027dfae1e1a4548862eb51321c38fb93f5bbb2a7bf22dcdcf1d87a870aafd771d2c5f8a70e750136cf342044d644b96bcb8ad6cf6b16d470ace00d98b68b2a88806eb87b75b2c4da104770461c002961f4759819046a1cb2e7488e7e0"
+  "sig": "965e1e282fe467329082c12af3cb4def1f0bd3433d95510f952320d16f8ffd83e89c38b38d61452438136487d1eb35948764156b3df356368472b9f388b6777da696380126231363949ce2007e739e01786176cc7b4f52ab1f5420d0a86e8f66a31c895912b2e4625cfd2618867b76c3fa88f0beb7d668a3df1d2f7a926b38fd62beb57ff1cb9e90a96d84c207ae03e460b264a2280a664387d7c7b020b49f199bd6662424a83d5a30e45652bffcc48ea691ee587d066bff1ebad2252be72abf08d03db297a1b9daeab947090020b4e71c9b368edb3322de12291f06734e6c5c8ccd0cd5058286417ae0b8a5914ec08a78d4626a913aeb1ff6391946657b611a0442e19123632362056a76d2af867888cedd6805f597d0fe02178c304513966bf4ad6f18dca0cef1250b1b8438941302a8a2d84ef2728b8054fc644499537a2e19e9264f0fac73fd151d8afdabd7c763f3d859e8dcabcb93cf2728a359748e16b6eee43fdb72236d885806f061406a4dd5baac68ee4b75c4b2615076254c473c"
 }
