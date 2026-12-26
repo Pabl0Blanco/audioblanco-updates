@@ -1,14 +1,14 @@
 {
-  "latest": "1.19.6",
+  "latest": "1.19.7",
   "url": "https://www.pabloblancomixing.com/stutterverse",
-  "notes": "New preset browser with categories and favorites, more accurate first-syllable detection, and a reverse swell that glides smoothly into the word.",
+  "notes": "Windows: works without any extra Microsoft package, and a rare freeze on very busy systems is fixed. Sound and controls are unchanged.",
   "mac": {
-    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.19.6/StutterVerse-1.19.6-Mac.pkg",
-    "sha256": "1f47ea26558eb06ffe9e46169e52f713d768ae1b623dc2163481d2353be33ac8"
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.19.7/StutterVerse-1.19.7-Mac.pkg",
+    "sha256": "f0273d0db8fb71bf8fd996468aecbb58c059881d09749a34cbe08a352d077bba"
   },
   "win": {
-    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.19.6/StutterVerse-1.19.6-Windows.exe",
-    "sha256": "1c947412591ba72cca7a3698899c118a1ffcfa83bc50c15fa2241f332c7d9e54"
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/stutterverse-1.19.7/StutterVerse-1.19.7-Windows.exe",
+    "sha256": "8fe36890d818b8950551f7312a6ab76ca1b4d0eb66fa5b2dd402d65b03eecd50"
   },
-  "sig": "19c1cadb253f7b32109d8e42de3a212ed892667b2f03b41ceada860c3f95146c088d5ee12d12379aae95ae441c6a6aa9aac6400b5a51d6ffd0c487f16947073d0e6ca7993d62200176c7eb283109631a9ffb1d2fc771110e26d668933c7807474222e796278aaa3b8341d54abe4870e6b66efec692a7ef95f19e70878435b6a6587449835274ae96febb067e89743a5995924d107f77336623e2598f3426f99a9a10201a14b6433aff8c080180c611e8de5eb209d57d1f37922e04dba569594bc9ac7886b437531ff5b5a9abdefda1b1a254f39755b2573ecd698ac34631c2cdedd22043c34d01880740d09316f0619514adf72ffc48baf324069ff73cc54cec2e2e84d76fc6879b77b4e031c29ed1f9d739b1f1d91b7fa38640d0c42327cc6eddc885aa17c7cfefd5e8fed10332462ada20f347a14d5a0d6f0fdb67053c6c7ba51ec85fff8a9139d44eac38a5b9cef3a7b43bd41fd390e848ba61d71fea7b024bbeb1e4eb0475f520f76361e4406a81fa02f9a7edc9c9fc6835434fe3622af4"
+  "sig": "a0324c93ad517756c7a8d0db162f41716ea23250aefb7bcbf1eb987c1bbbc8b2908ca8d20b6359523868cf61672f12432d6f4bb1daa108b1f9214d87648610dcf90baf3e2d792b03df3e5708d595acb9fb907257b2d7fa4141d26ce5adc10ef8b8e45d49bd3a4e1bef69bea883f2d8b3a0984cbd985acb63512167a241766d15cca861cce8a0fecc67a154131ae78f3fa53adbede53a28e479bc0095e5f07aeb0917c35645a7167c8f204033b371ca9e2976d8f886adc5b746a99cacc9c77a116be5e9d53e0c4a3f5413891c2c44e7d7046df8da298928e7281c964750bb0118eb9935cac735102dd93d2ec6ad4425b6cdf35f0f795ab887b3ba8ed5f60a0376bbd4a9c74b555179d6fb18a74f8f57960a5b6d59778065269f6c4d2fcfd667c6bcb26ac35dd3197dd3910cc5e2ee42ad94152efe544fdb05e41c3b426c663504a31d2dd3861aaf167222c836216172a987b77e26146c8cc8596a8cfb143b0058cbfb87558a26c4454286d7e3b590ee4f3f27cc230f70576f30a51d322c25e444"
 }
