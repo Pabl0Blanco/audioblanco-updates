@@ -1,0 +1,14 @@
+{
+  "latest": "0.12.0",
+  "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/tag/vision-0.12.0",
+  "notes": "New Vintage look, a short tour, a \"?\" that explains everything you point at, Dolby Atmos and surround up to 9.1.6, and smoother windows. Please restart your DAW after installing.",
+  "mac": {
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/vision-0.12.0/Vision-0.12.0-Mac.pkg",
+    "sha256": "7ad412bb267b2a34a11f2dc9deb34704b0d20b0d9f20a6660bfc05147e7a4312"
+  },
+  "win": {
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/vision-0.12.0/Vision-0.12.0-Windows.exe",
+    "sha256": "f4f3037004086b0507b7209e0165aac4777fc4c9833cb539a09b27e1f311b2c0"
+  },
+  "sig": "7faaf4951058dafb902eb86d9ed110cf5af2138d41b139c5000cf8ba30db29625bf98ea78562363aa64327105ba7c149679167a730bcef253a38b3978511ea3ad36c46e6fc7f5be8c6caafc267c85f8db8c7974a00e4a9f09b3592aad620dc8cc7aad4da57ce220a1998bf666890ad4ec74e26b741305216e13e2444525e08bec756960f56ad036d034e65e18382ef64d3bac6479f163dc8f6722e9fdb4843939688b8ad1d50e74a76c3d7665a9f35e2af441d2735ebf8568ca2eb33dc017ab4fd69d300bbdfcd3cf6a3e7c77af5d698ae7514fb4e789bd3778fb3672313f1efff2448b5e51468e8273c023e5838a7b86ba20a2d2b80f78155a385c7edb90927de38530ba995e19fa2f6ea5b4f5369655c9eb013d55401f302fec83446c9df51682ae7fdab53e452ddfa5dbf82aae4674c5ed51125d9e6b2a5f99847c103580da148b8d7919c138c6cd213c2e3fa462857e6ea1b357aa16fcc8de5caaef254fd1a01f646098c41290e8990d30495f53162716647cac215a6808ab413fa6266e6"
+}
