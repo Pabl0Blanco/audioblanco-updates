@@ -1,0 +1,14 @@
+{
+  "latest": "0.14.6",
+  "url": "https://www.pabloblancomixing.com/audioblanco",
+  "notes": "Saving a preset now closes the window, you can delete your own presets, and the plugin window is much faster on Retina screens.",
+  "mac": {
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/vocalrack-0.14.6/VocalRack-0.14.6-Mac.pkg",
+    "sha256": "de132cd686808a6a1f3cf5444a0784f567dc580e5f8380b43a3ad86d08ccf10b"
+  },
+  "win": {
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/vocalrack-0.14.6/VocalRack-0.14.6-Windows.exe",
+    "sha256": "01724a37073146f0b712c1e61c2bebbbaf19bd16fea27fcd2c2e702a37fb8be2"
+  },
+  "sig": "64d40572d15fc6d33825676a0e78946a5b16475912e34aaf4bba4d056cfe92c5a8eea307dd3cace757ba4a41ef0bf2723a241ae2a6ae2c57bbe9b919f67d01a7696fdddb73b00a74f76b7263904c9aee992071e049cf1e712d76c4dcebbdd6455f8a136e0e302f906b693d1e9fb97d0fb9e2209a7eb4f114a749006792ad82d0a9b8b1ce3730f61b815e0ea0f4487cf11bdfcda6b371425fcffbfdf1bb953e1438a0387a1b5503791c514aae7c78d01a1c1481eb990745e71a440705305acb22b6466d8b60b0fb2884150a2adc19d13e562a68482c9025c1c2138a312ea07a13884c28ff0233663b82daf39feadb1ef33af78c46bc24175289d1fab84feca531c959f56a977203e8e80e7dd49046bc792fd1619a0019ec9e5c55ec5004f7397b87a3885df057ab4600ec24a3882498a8e07b06133c1b2192ba41870714fdc497b9e0a8a75f16828d6cab9edc6eec95e522f5255f93d3f08e61591cb0a587d97d2e7af298d54a3ff65fb4029875803ceec81e8fa56c3ed766cbc3695e404ff3da"
+}
