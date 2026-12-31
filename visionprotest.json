@@ -1,0 +1,14 @@
+{
+  "latest": "0.13.0",
+  "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/tag/visionprotest-0.13.0",
+  "notes": "New: VU, RMS, PPM and K-14 meters, a scrolling genre list, and built-in updates for Vision Pro Test. Please restart your DAW after installing.",
+  "mac": {
+    "url": "https://github.com/Pabl0Blanco/audioblanco-updates/releases/download/visionprotest-0.13.0/Vision-Pro-Test-0.13.0-Mac.pkg",
+    "sha256": "40e4d794039fac3e2158eebc8fc46099c3060b4e69a7f97d4a28399672fe63da"
+  },
+  "win": {
+    "url": "",
+    "sha256": ""
+  },
+  "sig": "3806b01fdc02aca79cc00fdb1deda4b39fae8bb48314f305a8e45acb04c0214e1ffc8079c6085dc87e51f8529bb2072596d0d50422e35198fb3807108880febf4a02586093d197cc0ddd492b38bc18061342e7c227238476a2a8574851692506bcb1869410ddb2c2196c77deedd0fd675c7577acc7fa3c60c88a11e6d5bb978f8b7b4ed2cef3caee8aebe318301f9d42095ffd19c57d4ef34e11e636010846f32767a33a5d58f404c5211b875b3b4e6c85dfe17c88a46e51697681a56c42188021ae85de5d9bff05ce4e04643f9ab3c975919d349adf25abe795ee4ccf3e9513afe0d65ea3e88a1ce81fd1f0a7573f179030b5e41d5c8949664c71a41732127c81a98b319d75ba46c7fc4f979c28e6f7a2626df3de9ae8dc6e07357cc75f84123efa0fc7a964120092427455525cfab8354a860942a50dca6fbaa20f405d30d5e23312ffa7a014815315b0ffd94f6cff774c532c9995a2c5ab9d618e6fb554a126aa9761abef8d367bea603b6331ca13e55e9ea72d8542bac513d0884ea98191"
+}
